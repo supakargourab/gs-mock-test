@@ -78,7 +78,7 @@
         <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto">
           <i data-lucide="lock" class="w-7 h-7"></i>
         </div>
-        <h2 class="text-xl font-extrabold text-navy">আজকের মক টেস্ট এখন বন্ধ আছে</h2>
+        <h2 class="text-xl font-extrabold text-navy">আজকের কুইজ এখন বন্ধ আছে</h2>
         <p class="text-sm text-slate-600">
           পরীক্ষার সময় শেষ হয়ে গেছে অথবা পরবর্তী চ্যাপ্টারের টেস্ট এখনো চালু হয়নি। স্যার WhatsApp গ্রুপে জানালে আবার লিংকে ক্লিক করো।
         </p>
@@ -1268,7 +1268,7 @@
             url = window.location.origin + window.location.pathname;
           }
         } catch (e) {}
-        return `📝 *${APP_CONFIG.BRAND_NAME} — আজকের মক টেস্ট*\n\n📚 চ্যাপ্টার: ${q.title}\n🎓 ক্লাস: ${q.className}\n⏱️ সময়: ${q.durationMin} মিনিট (${q.questions.length}টি প্রশ্ন, মোট ${q.questions.length * q.marksPerQ} নম্বর)\n\n👇 নিচের লিংকে ক্লিক করে নিজের নাম ও ক্লাস দিয়ে পরীক্ষা সাবমিট করো:\n${url}`;
+        return `📝 *${APP_CONFIG.BRAND_NAME} — আজকের কুইজ*\n\n📚 চ্যাপ্টার: ${q.title}\n🎓 ক্লাস: ${q.className}\n⏱️ সময়: ${q.durationMin} মিনিট (${q.questions.length}টি প্রশ্ন, মোট ${q.questions.length * q.marksPerQ} নম্বর)\n\n👇 নিচের লিংকে ক্লিক করে নিজের নাম ও ক্লাস দিয়ে পরীক্ষা সাবমিট করো:\n${url}`;
       }
 
       function shareQuizOnWhatsApp() {
